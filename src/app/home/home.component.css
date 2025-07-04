@@ -1,0 +1,49 @@
+.categoriesbox{
+    border-radius: 5px;
+    text-align: center;
+    background-color: #fff;
+}
+.categoriesbox a{
+    text-decoration: none;
+    color: #000;
+}
+.categoriesContent{
+    padding: 20px 20px;
+}
+
+.categoriesContent img{
+    border-radius: 50px;
+    border:2px solid blue;
+    object-fit: contain;
+}
+
+.productbox{
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 30px 50px;
+}
+.productbox a{
+    cursor: pointer;
+}
+.productImg{
+width: 90%;
+height: 200px;
+}
+.productContent img{
+width: 100%;
+height: 100%;
+object-fit: contain;
+}
+.productContent h4{
+    font-size:16px ;
+    margin-top: 20px;
+}
+.productLink {
+    text-decoration: none;
+    color: #000;
+    font-weight: 400;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+
+}
